@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 \"C:\\\\Users\\\\Lenovo\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"animation scroll counter hero gym landing\" --domain ux -n 6)",
+      "Bash(python3 \"C:\\\\Users\\\\Lenovo\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"layout responsive hero landing sports\" --stack html-tailwind)"
+    ]
+  }
+}

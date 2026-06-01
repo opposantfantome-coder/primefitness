@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Fitness — Transform Your Body. Elevate Your Mind.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo" aria-label="Prime Fitness home">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="6" fill="#FF8C00"/>
+        <path d="M6 16h4v-5h3v5h6v-5h3v5h4" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 16h2M26 16h2" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <span>PRIME <strong>FITNESS</strong></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navMenu" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#membership">Membership</a></li>
+      <li><a href="#classes">Classes</a></li>
+      <li><a href="#trainers">Training</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#facilities">Facilities</a></li>
+      <li><a href="#community">Community</a></li>
+      <li><a href="#cta" class="nav-cta">Free Trial</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="hero" aria-label="Hero section">
+  <div class="hero-video-wrap" aria-hidden="true">
+    <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-overlay-grid" aria-hidden="true"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge reveal-up">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+      <span>#1 Premium Gym in the City</span>
+    </div>
+    <h1 class="hero-title reveal-up delay-1">
+      <span class="hero-title-main">PRIME</span>
+      <span class="hero-title-accent">FITNESS</span>
+    </h1>
+    <p class="hero-tagline reveal-up delay-2">Transform Your Body.<br><span class="accent-text">Elevate Your Mind.</span></p>
+    <div class="hero-ctas reveal-up delay-3">
+      <a href="#cta" class="btn btn-primary pulse-glow">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        Start Your Free Trial
+      </a>
+      <a href="#classes" class="btn btn-ghost">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16"/></svg>
+        View Classes
+      </a>
+    </div>
+    <div class="hero-stats reveal-up delay-4">
+      <div class="hero-stat">
+        <span class="stat-num" data-target="2500">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Members</span>
+      </div>
+      <div class="hero-stat-divider" aria-hidden="true"></div>
+      <div class="hero-stat">
+        <span class="stat-num" data-target="50">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Classes / Week</span>
+      </div>
+      <div class="hero-stat-divider" aria-hidden="true"></div>
+      <div class="hero-stat">
+        <span class="stat-num" data-target="15">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Expert Trainers</span>
+      </div>
+      <div class="hero-stat-divider" aria-hidden="true"></div>
+      <div class="hero-stat">
+        <span class="stat-num" data-target="8">0</span><span class="stat-suffix">yrs</span>
+        <span class="stat-label">Experience</span>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="hero-scroll" aria-label="Scroll to next section">
+    <span class="hero-scroll-line"></span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about-section" aria-labelledby="about-title">
+  <div class="container">
+    <div class="section-label reveal-up">OUR PHILOSOPHY</div>
+    <h2 class="section-title reveal-up delay-1" id="about-title">Why Prime Fitness<br><span class="accent-text">Is Different</span></h2>
+
+    <div class="about-grid">
+      <div class="about-visual reveal-left">
+        <div class="about-img-stack">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="State-of-the-art training floor at Prime Fitness" class="about-img-main" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&q=80" alt="Personal training session" class="about-img-secondary" loading="lazy">
+          <div class="about-badge-float">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <div>
+              <strong>5-Star Rated</strong>
+              <span>by 2,500+ members</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content reveal-right">
+        <p class="about-lead">At Prime Fitness, we don't just offer a gym — we offer a <span class="accent-text">complete transformation ecosystem</span> built around your goals, your timeline, and your potential.</p>
+
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2" stroke-linecap="round"><path d="M6 16H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2"/><path d="M12 12V20"/><path d="M8 20h8"/></svg>
+            </div>
+            <div>
+              <h3>State-of-the-Art Equipment</h3>
+              <p>Cutting-edge machines, free weights, functional training zones, and recovery tech updated every year.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3>Certified Expert Trainers</h3>
+              <p>15+ NASM, ISSA & ACE-certified coaches delivering science-backed programs with proven results.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <div>
+              <h3>Powerful Community</h3>
+              <p>Join a tribe of motivated individuals who push each other, celebrate wins, and never quit together.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <h3>Results-Driven Programs</h3>
+              <p>Personalized nutrition plans, body composition tracking, and progress assessments every 30 days.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-progress-bars">
+          <div class="progress-item">
+            <div class="progress-header"><span>Member Satisfaction</span><span class="progress-val">98%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="98"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header"><span>Goal Achievement Rate</span><span class="progress-val">87%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="87"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header"><span>Trainer Certification</span><span class="progress-val">100%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="100"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section id="membership" class="section membership-section" aria-labelledby="membership-title">
+  <div class="container">
+    <div class="section-label reveal-up">PRICING</div>
+    <h2 class="section-title reveal-up delay-1" id="membership-title">Choose Your<br><span class="accent-text">Membership Plan</span></h2>
+    <p class="section-subtitle reveal-up delay-2">Invest in yourself. Every plan includes full gym access, locker rooms, and our app.</p>
+
+    <div class="membership-grid">
+      <!-- Basic -->
+      <div class="plan-card reveal-up delay-1">
+        <div class="plan-badge plan-badge-basic">STARTER</div>
+        <div class="plan-name">Basic</div>
+        <div class="plan-price">
+          <span class="plan-amount">15,000</span>
+          <span class="plan-currency">FCFA<span>/mo</span></span>
+        </div>
+        <ul class="plan-features" role="list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00D9FF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Full gym floor access</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00D9FF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>2 group classes/week</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00D9FF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Locker room & showers</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00D9FF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Mobile app access</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00D9FF" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Fitness assessment</li>
+          <li class="plan-feature-disabled"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Personal training sessions</li>
+          <li class="plan-feature-disabled"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Nutrition coaching</li>
+        </ul>
+        <a href="#cta" class="btn btn-outline-plan">Get Started</a>
+      </div>
+
+      <!-- Premium (featured) -->
+      <div class="plan-card plan-card-featured reveal-up delay-2">
+        <div class="plan-badge plan-badge-premium">MOST POPULAR</div>
+        <div class="plan-name">Premium</div>
+        <div class="plan-price">
+          <span class="plan-amount">30,000</span>
+          <span class="plan-currency">FCFA<span>/mo</span></span>
+        </div>
+        <ul class="plan-features" role="list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Everything in Basic</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Unlimited group classes</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>4 PT sessions/month</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Nutrition plan</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Monthly body assessment</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Sauna & recovery zone</li>
+          <li class="plan-feature-disabled"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>VIP lounge access</li>
+        </ul>
+        <a href="#cta" class="btn btn-primary pulse-glow">Get Started</a>
+      </div>
+
+      <!-- Elite -->
+      <div class="plan-card reveal-up delay-3">
+        <div class="plan-badge plan-badge-elite">VIP</div>
+        <div class="plan-name">Elite</div>
+        <div class="plan-price">
+          <span class="plan-amount">50,000</span>
+          <span class="plan-currency">FCFA<span>/mo</span></span>
+        </div>
+        <ul class="plan-features" role="list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Everything in Premium</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Unlimited PT sessions</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Dedicated personal coach</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>VIP lounge & spa access</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Weekly meal planning</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Priority class booking</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Guest passes (2/month)</li>
+        </ul>
+        <a href="#cta" class="btn btn-outline-plan btn-outline-elite">Get Started</a>
+      </div>
+    </div>
+
+    <p class="membership-note reveal-up">All plans include a <strong>7-day free trial</strong>. No contract required. Cancel anytime.</p>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section id="classes" class="section classes-section" aria-labelledby="classes-title">
+  <div class="container">
+    <div class="section-label reveal-up">SCHEDULE & CLASSES</div>
+    <h2 class="section-title reveal-up delay-1" id="classes-title">Find Your<br><span class="accent-text">Perfect Class</span></h2>
+    <p class="section-subtitle reveal-up delay-2">Over 50 weekly classes led by expert instructors. Every level, every goal.</p>
+
+    <div class="classes-filter reveal-up delay-2" role="group" aria-label="Filter classes by category">
+      <button class="filter-btn active" data-filter="all">All Classes</button>
+      <button class="filter-btn" data-filter="hiit">HIIT</button>
+      <button class="filter-btn" data-filter="strength">Strength</button>
+      <button class="filter-btn" data-filter="cardio">Cardio</button>
+      <button class="filter-btn" data-filter="mind">Mind & Body</button>
+    </div>
+
+    <div class="classes-grid">
+      <article class="class-card reveal-up delay-1" data-cat="hiit">
+        <div class="class-img-wrap">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80" alt="HIIT training session" loading="lazy">
+          <div class="class-overlay">
+            <span class="class-level class-level-hard">Advanced</span>
+          </div>
+          <div class="class-category">HIIT</div>
+        </div>
+        <div class="class-body">
+          <div class="class-meta">
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>45 min</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Max 20</span>
+          </div>
+          <h3>HIIT Burn</h3>
+          <p>High-intensity intervals to torch calories, build endurance, and ignite your metabolism.</p>
+          <div class="class-footer">
+            <div class="class-instructor">
+              <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=40&q=80" alt="Coach Alex" loading="lazy">
+              <span>Coach Alex</span>
+            </div>
+            <a href="#cta" class="class-book-btn">Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card reveal-up delay-2" data-cat="strength">
+        <div class="class-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=500&q=80" alt="CrossFit training" loading="lazy">
+          <div class="class-overlay">
+            <span class="class-level class-level-hard">Advanced</span>
+          </div>
+          <div class="class-category">CrossFit</div>
+        </div>
+        <div class="class-body">
+          <div class="class-meta">
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>60 min</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Max 15</span>
+          </div>
+          <h3>CrossFit WOD</h3>
+          <p>Functional movements at high intensity. Build raw strength, power, and athletic performance.</p>
+          <div class="class-footer">
+            <div class="class-instructor">
+              <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=40&q=80" alt="Coach Marcus" loading="lazy">
+              <span>Coach Marcus</span>
+            </div>
+            <a href="#cta" class="class-book-btn">Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card reveal-up delay-3" data-cat="cardio">
+        <div class="class-img-wrap">
+          <img src="https://images.unsplash.com/photo-1520877880798-5ee004e3f11e?w=500&q=80" alt="Spinning class" loading="lazy">
+          <div class="class-overlay">
+            <span class="class-level class-level-mid">Intermediate</span>
+          </div>
+          <div class="class-category">Spinning</div>
+        </div>
+        <div class="class-body">
+          <div class="class-meta">
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>45 min</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Max 25</span>
+          </div>
+          <h3>Power Cycling</h3>
+          <p>Rhythm-based indoor cycling to energizing music. Maximum cardio, maximum sweat, maximum results.</p>
+          <div class="class-footer">
+            <div class="class-instructor">
+              <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=40&q=80" alt="Coach Sarah" loading="lazy">
+              <span>Coach Sarah</span>
+            </div>
+            <a href="#cta" class="class-book-btn">Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card reveal-up delay-1" data-cat="mind">
+        <div class="class-img-wrap">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500&q=80" alt="Yoga class" loading="lazy">
+          <div class="class-overlay">
+            <span class="class-level class-level-easy">All Levels</span>
+          </div>
+          <div class="class-category">Yoga</div>
+        </div>
+        <div class="class-body">
+          <div class="class-meta">
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>60 min</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Max 20</span>
+          </div>
+          <h3>Power Yoga</h3>
+          <p>Strengthen the mind-body connection, improve flexibility, and restore balance and inner focus.</p>
+          <div class="class-footer">
+            <div class="class-instructor">
+              <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=40&q=80" alt="Coach Priya" loading="lazy">
+              <span>Coach Priya</span>
+            </div>
+            <a href="#cta" class="class-book-btn">Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card reveal-up delay-2" data-cat="hiit">
+        <div class="class-img-wrap">
+          <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=500&q=80" alt="Boxing class" loading="lazy">
+          <div class="class-overlay">
+            <span class="class-level class-level-mid">Intermediate</span>
+          </div>
+          <div class="class-category">Boxing</div>
+        </div>
+        <div class="class-body">
+          <div class="class-meta">
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>50 min</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Max 16</span>
+          </div>
+          <h3>Boxing Fundamentals</h3>
+          <p>Learn proper technique, combos, footwork. Full-body conditioning with a fighter's edge.</p>
+          <div class="class-footer">
+            <div class="class-instructor">
+              <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=40&q=80" alt="Coach Jay" loading="lazy">
+              <span>Coach Jay</span>
+            </div>
+            <a href="#cta" class="class-book-btn">Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="class-card reveal-up delay-3" data-cat="strength">
+        <div class="class-img-wrap">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=500&q=80" alt="Strength training" loading="lazy">
+          <div class="class-overlay">
+            <span class="class-level class-level-easy">Beginner</span>
+          </div>
+          <div class="class-category">Strength</div>
+        </div>
+        <div class="class-body">
+          <div class="class-meta">
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>55 min</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Max 18</span>
+          </div>
+          <h3>Strong Foundations</h3>
+          <p>Master the fundamental lifts — squat, bench, deadlift — with expert form coaching and progression.</p>
+          <div class="class-footer">
+            <div class="class-instructor">
+              <img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=40&q=80" alt="Coach Derek" loading="lazy">
+              <span>Coach Derek</span>
+            </div>
+            <a href="#cta" class="class-book-btn">Book</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINERS / PERSONAL TRAINING -->
+<section id="trainers" class="section trainers-section" aria-labelledby="trainers-title">
+  <div class="container">
+    <div class="section-label reveal-up">PERSONAL TRAINING</div>
+    <h2 class="section-title reveal-up delay-1" id="trainers-title">Train 1-on-1 With<br><span class="accent-text">The Best</span></h2>
+    <p class="section-subtitle reveal-up delay-2">Customized programming, accountability, and expert coaching — just for you.</p>
+
+    <div class="trainers-grid">
+      <div class="trainer-card reveal-up delay-1">
+        <div class="trainer-img-wrap">
+          <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&q=80" alt="Alex Diagne, Head Strength Coach" loading="lazy">
+          <div class="trainer-overlay">
+            <a href="#cta" class="trainer-book" aria-label="Book session with Alex Diagne">Book Session</a>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <h3>Alex Diagne</h3>
+          <span class="trainer-role">Head Strength Coach</span>
+          <div class="trainer-certs">
+            <span>NASM-CPT</span><span>CSCS</span>
+          </div>
+          <p>8 years transforming athletes. Specializes in hypertrophy, powerlifting, and body recomposition.</p>
+          <div class="trainer-stat-row">
+            <div><strong>200+</strong><span>Clients</span></div>
+            <div><strong>8 yrs</strong><span>Experience</span></div>
+            <div><strong>4.9★</strong><span>Rating</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trainer-card reveal-up delay-2">
+        <div class="trainer-img-wrap">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&q=80" alt="Sarah Mbeki, HIIT & Cardio Specialist" loading="lazy">
+          <div class="trainer-overlay">
+            <a href="#cta" class="trainer-book" aria-label="Book session with Sarah Mbeki">Book Session</a>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <h3>Sarah Mbeki</h3>
+          <span class="trainer-role">HIIT & Cardio Specialist</span>
+          <div class="trainer-certs">
+            <span>ACE-CPT</span><span>Precision Nutrition</span>
+          </div>
+          <p>Cardio conditioning and fat loss expert. Helping clients unlock their athletic potential since 2016.</p>
+          <div class="trainer-stat-row">
+            <div><strong>150+</strong><span>Clients</span></div>
+            <div><strong>6 yrs</strong><span>Experience</span></div>
+            <div><strong>5.0★</strong><span>Rating</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trainer-card reveal-up delay-3">
+        <div class="trainer-img-wrap">
+          <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=400&q=80" alt="Marcus Touré, CrossFit Coach" loading="lazy">
+          <div class="trainer-overlay">
+            <a href="#cta" class="trainer-book" aria-label="Book session with Marcus Touré">Book Session</a>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <h3>Marcus Touré</h3>
+          <span class="trainer-role">CrossFit & Functional Coach</span>
+          <div class="trainer-certs">
+            <span>CF-L2</span><span>ISSA-CPT</span>
+          </div>
+          <p>Former competitive athlete turned coach. Masters functional fitness and athletic performance.</p>
+          <div class="trainer-stat-row">
+            <div><strong>180+</strong><span>Clients</span></div>
+            <div><strong>7 yrs</strong><span>Experience</span></div>
+            <div><strong>4.8★</strong><span>Rating</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pt-banner reveal-up">
+      <div class="pt-banner-content">
+        <h3>Ready for a personalized program?</h3>
+        <p>Book a free 30-minute consultation. No commitment. Just results.</p>
+      </div>
+      <a href="#cta" class="btn btn-primary pulse-glow">Book Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section testimonials-section" aria-labelledby="testimonials-title">
+  <div class="container">
+    <div class="section-label reveal-up">SUCCESS STORIES</div>
+    <h2 class="section-title reveal-up delay-1" id="testimonials-title">Real Members,<br><span class="accent-text">Real Results</span></h2>
+
+    <div class="before-after-wrap reveal-up delay-2" aria-label="Before and after transformation comparison">
+      <div class="before-after-slider" id="baSlider" role="img" aria-label="Member transformation: before on left, after on right">
+        <div class="ba-after">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=700&q=80" alt="After transformation - athletic physique" loading="lazy">
+          <span class="ba-label ba-label-after">AFTER</span>
+        </div>
+        <div class="ba-before" id="baBefore">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700&q=80" alt="Before transformation - starting point" loading="lazy">
+          <span class="ba-label ba-label-before">BEFORE</span>
+        </div>
+        <div class="ba-handle" id="baHandle" role="slider" aria-label="Drag to compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>
+        </div>
+      </div>
+      <p class="ba-caption">Member transformation — 6 months with Prime Fitness Elite Plan</p>
+    </div>
+
+    <div class="testimonials-carousel reveal-up" id="testimonialsCarousel" aria-label="Member testimonials">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <blockquote>"I lost 18kg in 5 months with Coach Alex's program. Prime Fitness changed my life. The community keeps you accountable like nothing else."</blockquote>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&q=80" alt="Kofi Mensah" loading="lazy">
+            <div>
+              <strong>Kofi Mensah</strong>
+              <span>Premium Member · 8 months</span>
+            </div>
+            <div class="testimonial-result result-green">-18kg</div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <blockquote>"The spinning classes are addictive! Sarah's energy is contagious. I went from barely finishing one class to doing 5 sessions a week. Incredible transformation."</blockquote>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&q=80" alt="Amina Coulibaly" loading="lazy">
+            <div>
+              <strong>Amina Coulibaly</strong>
+              <span>Elite Member · 1 year</span>
+            </div>
+            <div class="testimonial-result result-orange">+12kg muscle</div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <blockquote>"Best investment I've made. The Elite plan gives you everything — nutrition, coaching, the VIP lounge. I feel like a professional athlete. Worth every franc."</blockquote>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&q=80" alt="Jean-Baptiste N'Gom" loading="lazy">
+            <div>
+              <strong>Jean-Baptiste N'Gom</strong>
+              <span>Elite Member · 14 months</span>
+            </div>
+            <div class="testimonial-result result-cyan">Total transformation</div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF8C00" aria-hidden="true"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+          </div>
+          <blockquote>"I joined Prime Fitness hesitant and intimidated. The trainers welcomed me immediately. Six months later I'm deadlifting twice my bodyweight. I'm hooked."</blockquote>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=60&q=80" alt="Fatou Diallo" loading="lazy">
+            <div>
+              <strong>Fatou Diallo</strong>
+              <span>Premium Member · 6 months</span>
+            </div>
+            <div class="testimonial-result result-green">2x strength</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="carousel-controls" aria-label="Testimonial navigation">
+        <button class="carousel-btn" id="prevTestimonial" aria-label="Previous testimonial">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Testimonial pages"></div>
+        <button class="carousel-btn" id="nextTestimonial" aria-label="Next testimonial">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities" class="section facilities-section" aria-labelledby="facilities-title">
+  <div class="container">
+    <div class="section-label reveal-up">WORLD-CLASS FACILITIES</div>
+    <h2 class="section-title reveal-up delay-1" id="facilities-title">Train in an<br><span class="accent-text">Elite Environment</span></h2>
+
+    <div class="facilities-bento reveal-up delay-2">
+      <div class="facility-item facility-large">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" alt="Main training floor with premium equipment" loading="lazy">
+        <div class="facility-overlay">
+          <h3>Main Training Floor</h3>
+          <p>5,000 sqm of premium gym floor with the latest Technogym & Life Fitness equipment</p>
+        </div>
+      </div>
+      <div class="facility-item">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=80" alt="CrossFit and functional training zone" loading="lazy">
+        <div class="facility-overlay">
+          <h3>CrossFit Zone</h3>
+          <p>Dedicated functional training space with rigs, boxes, and ropes</p>
+        </div>
+      </div>
+      <div class="facility-item">
+        <img src="https://images.unsplash.com/photo-1520877880798-5ee004e3f11e?w=400&q=80" alt="Indoor cycling studio" loading="lazy">
+        <div class="facility-overlay">
+          <h3>Cycling Studio</h3>
+          <p>30-bike immersive cycling studio with LED lighting and premium sound</p>
+        </div>
+      </div>
+      <div class="facility-item">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=80" alt="Yoga and mind-body studio" loading="lazy">
+        <div class="facility-overlay">
+          <h3>Yoga Studio</h3>
+          <p>Peaceful dedicated space for yoga, meditation, and recovery</p>
+        </div>
+      </div>
+      <div class="facility-item">
+        <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=400&q=80" alt="Sauna and recovery area" loading="lazy">
+        <div class="facility-overlay">
+          <h3>Recovery & Sauna</h3>
+          <p>Finnish sauna, steam room, cold plunge, and stretching area</p>
+        </div>
+      </div>
+      <div class="facility-item">
+        <img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=400&q=80" alt="VIP locker rooms" loading="lazy">
+        <div class="facility-overlay">
+          <h3>VIP Locker Rooms</h3>
+          <p>Premium locker rooms with private showers, vanity areas, and amenities</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG / TIPS -->
+<section id="blog" class="section blog-section" aria-labelledby="blog-title">
+  <div class="container">
+    <div class="section-label reveal-up">FITNESS TIPS</div>
+    <h2 class="section-title reveal-up delay-1" id="blog-title">Knowledge is<br><span class="accent-text">Power</span></h2>
+
+    <div class="blog-grid">
+      <article class="blog-card reveal-up delay-1">
+        <div class="blog-img-wrap">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=500&q=80" alt="Nutrition tips article" loading="lazy">
+          <span class="blog-cat">Nutrition</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta">
+            <span>June 1, 2026</span>
+            <span>5 min read</span>
+          </div>
+          <h3>The 5 Macros Every Athlete Needs to Track</h3>
+          <p>Stop guessing your nutrition. Here's the science-backed breakdown of what fuels performance and recovery.</p>
+          <a href="#" class="blog-link" aria-label="Read full article about macros">Read More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal-up delay-2">
+        <div class="blog-img-wrap">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80" alt="Training tips article" loading="lazy">
+          <span class="blog-cat">Training</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta">
+            <span>May 25, 2026</span>
+            <span>4 min read</span>
+          </div>
+          <h3>Progressive Overload: The Key to Never Plateauing</h3>
+          <p>Why most people stop making gains — and the one principle that guarantees continuous progress.</p>
+          <a href="#" class="blog-link" aria-label="Read full article about progressive overload">Read More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal-up delay-3">
+        <div class="blog-img-wrap">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500&q=80" alt="Recovery tips article" loading="lazy">
+          <span class="blog-cat">Recovery</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta">
+            <span>May 18, 2026</span>
+            <span>6 min read</span>
+          </div>
+          <h3>Why Sleep is Your #1 Performance-Enhancing Drug</h3>
+          <p>The underrated secret of elite athletes. How optimizing sleep can double your results in the gym.</p>
+          <a href="#" class="blog-link" aria-label="Read full article about sleep and recovery">Read More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section id="community" class="section community-section" aria-labelledby="community-title">
+  <div class="container">
+    <div class="section-label reveal-up">OUR COMMUNITY</div>
+    <h2 class="section-title reveal-up delay-1" id="community-title">More Than a Gym —<br><span class="accent-text">A Movement</span></h2>
+
+    <div class="community-grid">
+      <div class="community-spotlight reveal-left">
+        <div class="spotlight-label">Member Spotlight</div>
+        <div class="spotlight-card">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=500&q=80" alt="Community member spotlight" loading="lazy">
+          <div class="spotlight-content">
+            <h3>Ibrahima Sow</h3>
+            <span>Elite Member of the Month</span>
+            <p>"I came in broken and burned out. Prime Fitness rebuilt me — body and mind. Now I compete regionally. This community is everything."</p>
+            <div class="spotlight-stats">
+              <span>Lost 22kg</span>
+              <span>16 months</span>
+              <span>Now competing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="community-events reveal-right">
+        <h3 class="events-title">Upcoming Events</h3>
+        <div class="event-list">
+          <div class="event-item">
+            <div class="event-date">
+              <strong>14</strong>
+              <span>JUN</span>
+            </div>
+            <div class="event-info">
+              <h4>Prime Fitness Open Challenge</h4>
+              <p>Internal competition — strength & endurance WOD. All levels welcome.</p>
+              <span class="event-tag">Competition</span>
+            </div>
+          </div>
+          <div class="event-item">
+            <div class="event-date">
+              <strong>21</strong>
+              <span>JUN</span>
+            </div>
+            <div class="event-info">
+              <h4>Nutrition Workshop</h4>
+              <p>Free seminar with Certified Nutrition Coach on meal prepping for performance.</p>
+              <span class="event-tag">Workshop</span>
+            </div>
+          </div>
+          <div class="event-item">
+            <div class="event-date">
+              <strong>5</strong>
+              <span>JUL</span>
+            </div>
+            <div class="event-info">
+              <h4>30-Day Summer Shred Challenge</h4>
+              <p>Team-based challenge with prizes. Burn fat, build community, win together.</p>
+              <span class="event-tag">Challenge</span>
+            </div>
+          </div>
+          <div class="event-item">
+            <div class="event-date">
+              <strong>19</strong>
+              <span>JUL</span>
+            </div>
+            <div class="event-info">
+              <h4>Member Appreciation BBQ</h4>
+              <p>Annual outdoor celebration — meet the team, celebrate transformations.</p>
+              <span class="event-tag">Social</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="section cta-section" aria-labelledby="cta-title">
+  <div class="cta-bg" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80" alt="">
+    <div class="cta-overlay"></div>
+  </div>
+  <div class="container cta-container">
+    <div class="cta-content reveal-up">
+      <div class="section-label">FREE TRIAL</div>
+      <h2 class="section-title" id="cta-title">Ready to<br><span class="accent-text">Transform?</span></h2>
+      <p class="section-subtitle">Start your 7-day free trial. No credit card required. No commitment. Just results.</p>
+    </div>
+
+    <form class="cta-form reveal-up delay-2" id="ctaForm" novalidate aria-label="Free trial signup form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">First Name</label>
+          <input type="text" id="fname" name="fname" placeholder="Kofi" required autocomplete="given-name">
+        </div>
+        <div class="form-group">
+          <label for="lname">Last Name</label>
+          <input type="text" id="lname" name="lname" placeholder="Mensah" required autocomplete="family-name">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+221 77 000 0000" autocomplete="tel">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="goal">Your Primary Goal</label>
+        <select id="goal" name="goal">
+          <option value="">Select your goal...</option>
+          <option value="fat-loss">Fat Loss & Body Composition</option>
+          <option value="muscle">Muscle Gain & Strength</option>
+          <option value="endurance">Endurance & Cardio</option>
+          <option value="flexibility">Flexibility & Recovery</option>
+          <option value="general">General Fitness & Health</option>
+          <option value="performance">Athletic Performance</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="plan">Preferred Plan</label>
+        <select id="plan" name="plan">
+          <option value="">Select a plan...</option>
+          <option value="basic">Basic — 15,000 FCFA/month</option>
+          <option value="premium">Premium — 30,000 FCFA/month</option>
+          <option value="elite">Elite — 50,000 FCFA/month</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary btn-full pulse-glow" id="formSubmit">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        Claim My Free Trial
+      </button>
+      <p class="form-note">By submitting, you agree to receive communications from Prime Fitness. Unsubscribe anytime.</p>
+    </form>
+
+    <div class="cta-success hidden" id="ctaSuccess" role="alert" aria-live="polite">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      <h3>You're in!</h3>
+      <p>Your free trial has been activated. Our team will reach out within 24 hours to schedule your first session.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo" aria-label="Prime Fitness home">
+          <svg width="36" height="36" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="6" fill="#FF8C00"/>
+            <path d="M6 16h4v-5h3v5h6v-5h3v5h4" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 16h2M26 16h2" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <span>PRIME <strong>FITNESS</strong></span>
+        </a>
+        <p>Transform Your Body. Elevate Your Mind. Your premium fitness destination — results guaranteed.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="#" aria-label="Follow us on Instagram" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Follow us on Facebook" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Follow us on YouTube" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+          <a href="#" aria-label="Follow us on TikTok" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul role="list">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#membership">Membership Plans</a></li>
+          <li><a href="#classes">Classes</a></li>
+          <li><a href="#trainers">Personal Training</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#blog">Blog & Tips</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Opening Hours</h4>
+        <div class="hours-list">
+          <div class="hours-row"><span>Mon — Fri</span><span class="hours-time">5:00 — 23:00</span></div>
+          <div class="hours-row"><span>Saturday</span><span class="hours-time">6:00 — 22:00</span></div>
+          <div class="hours-row"><span>Sunday</span><span class="hours-time">8:00 — 20:00</span></div>
+          <div class="hours-row hours-holiday"><span>Public Holidays</span><span class="hours-time">8:00 — 18:00</span></div>
+        </div>
+        <div class="footer-open-badge">
+          <span class="open-dot" aria-hidden="true"></span>
+          Open Now
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-list" role="list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>123 Rue de la Victoire, Plateau<br>Dakar, Sénégal</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.42 2 2 0 0 1 3.62 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+221770000000">+221 77 000 0000</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF8C00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:hello@primefitness.sn">hello@primefitness.sn</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Prime Fitness. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky CTA -->
+<div class="sticky-cta" id="stickyCta" aria-label="Quick sign up">
+  <a href="#cta" class="btn btn-primary btn-sm pulse-glow">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+    Start Free Trial
+  </a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
